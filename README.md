@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **Taran66/Taran66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -12,4 +11,3 @@ Here are some ideas to get you started:
 - 💬 Ask me about any topic within the scope of Software Engineering and AI.
 - 📫 How to reach me
 - ⚡ Fun fact: Coffee and Code Lover
--->
